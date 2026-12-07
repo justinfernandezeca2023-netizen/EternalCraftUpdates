@@ -1,6 +1,7 @@
 {
-  "version": "3.2.4",
+  "version": "3.2.5",
   "url": "https://github.com/justinfernandezeca2023-netizen/EternalCraftUpdates/releases/latest",
-  "notes": ["¡Olvídate de las configuraciones manuales! Ahora puedes instalar OptiFine automáticamente y mejorar tu rendimiento al instante."],
+  "notes": ["Cursor y barras: el tiempo y el volumen ahora muestran la manita. Al pasar el cursor, el punto crece y la barra se engorda un poco. Un clic en cualquier punto de la barra salta ahí, y se puede arrastrar. Esto aplica a todas las barras del launcher, también a las de RAM y ajustes. También puse la manita en los desplegables. 
+  Video: en "Sonando ahora" el cuadro es ahora 16:9 y muestra el video de YouTube. El audio sigue saliendo por el motor de siempre, así que el ecualizador, el normalizador y el volumen siguen funcionando. Si el video falla, se queda la portada y la música sigue."],
   "sha256": ""
 }
