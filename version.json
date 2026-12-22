@@ -1,6 +1,26 @@
 {
-  "version": "3.3.0",
-  "url": "https://github.com/justinfernandezeca2023-netizen/EternalCraftUpdates/releases/download/v3.3.0/EternalLauncher3.3.0.zip",
-  "notes": ["Nuevo: Más opciones de servidores."],
+  "version": "4.0.0",
+  "url": "https://github.com/justinfernandezeca2023-netizen/EternalCraftUpdates/releases/download/v4.0.0/EternalLauncher4.0.0.zip",
+  "notes": [
+    "Nuevo: Modo Bajo Consumo / FPS Boost y Game Booster.",
+    "Nuevo: Vista de skin en 3D y creador de skins pintando sobre el modelo.",
+    "Nuevo: Galería de capturas y grabador de clips con F8 (requiere FFmpeg).",
+    "Nuevo: Importa mundos, mods y servidores desde TLauncher, SKlauncher, CurseForge y Prism.",
+    "Nuevo: Reparador de archivos corruptos.",
+    "Nuevo: Jugar en LAN por internet con e4mc, también con cuentas offline (Fabric y Forge compatibles).",
+    "Nuevo: Widgets personalizables en el inicio.",
+    "Nuevo: Escáner básico de mods sospechosos.",
+    "Nuevo: Logros y tarjeta de jugador para compartir.",
+    "Nuevo: Arrastra y suelta mods, mundos, texturas y skins en el launcher.",
+    "Nuevo: Modo Enfoque para silenciar otras aplicaciones al jugar.",
+    "Nuevo: Copia portable para memoria USB.",
+    "Nuevo: Mascota Creeper y sonidos del launcher.",
+    "Nuevo: Generador de miras (1.20.2+) y ajuste de sensibilidad del ratón.",
+    "Nuevo: Rescate de PC para cerrar Minecraft si se congela (Ctrl+Shift+K).",
+    "Nuevo: Modo Streamer (Ctrl+Shift+S).",
+    "Nuevo: Buscaminas de Creepers.",
+    "Nuevo: Convertidor de mundos Java a Bedrock (requiere Chunker).",
+    "Mejora: Ventanas y avisos nuevos adaptados al estilo del launcher."
+  ],
   "sha256": ""
 }
